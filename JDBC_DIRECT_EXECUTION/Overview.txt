@@ -1,0 +1,21 @@
+All in part of java.sql package
+
+1️⃣ Class.forName("com.mysql.cj.jdbc.Driver");
+→ loads the MySQL JDBC driver (so Java knows how to talk to MySQL).
+
+2️⃣ Connection con = DriverManager.getConnection(...);
+ → connects your Java program to the MySQL database (testdb here).
+
+3️⃣ Statement statement = con.createStatement();
+→ creates an object you’ll use to run SQL queries like SELECT, INSERT, etc.
+
+
+
+//Direct run command
+javac -cp ".;mysql-connector-j-8.0.xx.jar" Jdbc.java
+java  -cp ".;mysql-connector-j-8.0.xx.jar" Jdbc
+
+-cp stands for classpath in Java.
+The classpath tells Java where to look for:
+Your own compiled .class files, and
+Any external libraries (like MySQL Connector JAR) you’re using.
